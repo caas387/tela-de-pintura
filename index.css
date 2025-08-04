@@ -1,0 +1,35 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: linear-gradient(to bottom right, #e0f7fa, #ffffff);
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+canvas {
+  display: block;
+  margin: 20px auto;
+  border: 3px solid #ccc;
+  border-radius: 15px;
+  background-color: white;
+}
+
+.tool-icon {
+  position: fixed;
+  pointer-events: none;
+  font-size: 32px;
+  color: #007566;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+}
+

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pintura Infantil</title>
+    <link rel="stylesheet" href="index.css" />
+    <!-- Bootstrap Icons (ou use Font Awesome se preferir) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="toolbar">
+        <label for="colorPicker">🎨</label>
+        <input type="color" id="colorPicker" value="#000000" />
+        <input type="range" id="brushSize" min="1" max="20" value="5" />
+
+        <button onclick="activateBrush()">✏️ Pincel</button>
+        <button onclick="toggleEraser()">🧽 Borracha</button>
+        <button onclick="changeBackground()">🖌️ Fundo</button>
+        <button onclick="clearCanvas()">🧹 Limpar</button>
+        <button onclick="saveCanvas()">💾 Salvar</button>
+    </div>
+
+
+    <canvas id="drawingCanvas"></canvas>
+
+    <!-- Ícone flutuante -->
+    <div id="toolIcon" class="tool-icon bi bi-brush-fill"></div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
